@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css">
+    <script scr="	https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" ></script>
+
+</head>
+<body> 
+ <style>
+.mb-1{
+    margin-top: 5% ;
+  
+   
+}
+
+form{
+    color: #fff;
+    border-radius: 12px;
+    margin: auto;
+    padding: 12px;
+    align-items: center;
+    width: 50%;
+    height: 50%;
+    background-image: linear-gradient(to bottom right, rgb(219, 117, 219) 50% , white 50%);
+    justify-content: center;
+      box-shadow: 4px 4px 18px rgb(191, 192, 248);
+}
+.btn{
+    margin-top: 5px;
+    border-radius: 12px;
+    margin-left: 50%;
+    background-color:  rgb(219, 117, 219);
+    color: #fff;
+}
+.btn:hover{
+    background-color: rgb(205, 189, 219);
+}
+
+.btn:active{
+    background-color: rgb(191, 147, 230);
+}
+
+</style>
+
+
+
+
+
+    <form action="" method="post">
+        {% csrf_token %}
+        <div class="mb-3">
+    <div class="mb-1"  >
+
+        <h1 style="text-align: center; font-family: sans-serif; font-weight: bold; font-size: 100;">SignUp Page</h1>
+<label for="">Username</label>
+<input type="text" class="form-control" placeholder="@username">
+
+<label for="">First Name</label>
+<input type="text" class="form-control" placeholder="First Name">
+
+<label for="">Last Name</label>
+<input type="text" class="form-control" placeholder="Last Name">
+
+<label for="">Email</label>
+<input type="email" class="form-control" placeholder="digitalprinceexample@gmail.com">
+<label for="">Password</label>
+<input type="password" class="form-control" placeholder="Password">
+
+<label for="">Confirm Password</label>
+<input type="password" class="form-control" placeholder="Confirm your password">
+
+<button type="button" class="btn">Register</button>
+ </div>
+    </div>
+    </form>
+   
+</html>
